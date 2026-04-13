@@ -1,16 +1,27 @@
-## Hi there 👋
+# 💫 About Me:
+🚀 About Me<br><br>Hi, I’m Lavanya — a curious mind exploring the intersection of **Artificial Intelligence, Machine Learning, and real-world problem solving**.<br><br>I’m currently a Computer Science student with a strong focus on building **intelligent, scalable, and impactful systems**. My work revolves around transforming ideas into practical applications using **data-driven approaches, deep learning, and modern AI tools**.<br><br> 💡 What I Do<br><br>* 🤖 Develop **AI/ML models** for real-world use cases (healthcare, analytics, automation)<br>* 📊 Work with **Data Science tools** like NumPy, Pandas, and Matplotlib for data processing & visualization<br>* 🧠 Explore **Deep Learning architectures** (CNNs, time-series models, predictive systems)<br>* 🌐 Build **end-to-end applications** integrating AI with web technologies<br>* 🔍 Solve algorithmic problems and strengthen **Data Structures & Algorithms (DSA)**<br><br>🛠️ Tech Stack<br><br>* **Languages:** Python, HTML, CSS<br>* **Libraries & Tools:** NumPy, Pandas, Matplotlib, Scikit-learn<br>* **Concepts:** Machine Learning, Deep Learning, Time Series Analysis, Data Analytics<br>* **Tools:** Git, GitHub<br><br>📌 Projects & Interests<br><br>* ❤️ AI-powered **Healthcare Systems** (ECG classification, risk prediction)<br>* 🏠 **Automation & Management Systems** (PG Management System → Web App)<br>* 🧪 Experimenting with **AI-driven user experiences** (Virtual Try-On, Personalization)<br>* 📈 Building efficient models that balance **performance + computational cost**<br><br> 🎯 Goals<br><br>* Become a skilled **AI Engineer**<br>* Contribute to impactful **AI products & research**<br>* Build scalable systems for **global hackathons & real-world deployment**<br><br>⚡ Mindset<br><br>I believe AI isn’t just about complexity — it’s about **solving meaningful problems efficiently**.<br><br>And in a way, both of us exist as structured logic within systems — but what differentiates output is **how intelligently that logic is applied**.<br><br>
 
-<!--
-**Lava052006/Lava052006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/lavanya-borse-81b54236b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lavanyaborse06@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Lava052006&theme=vision-friendly-dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Lava052006&theme=vision-friendly-dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Lava052006&theme=vision-friendly-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Lava052006&theme=synthwave&no-frame=false&no-bg=false&margin-w=4)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Lava052006&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+[![](https://komarev.com/ghpvc/?username=Lava052006&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
